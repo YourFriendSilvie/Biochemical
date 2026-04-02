@@ -1,0 +1,9 @@
+{
+  "itemGroup.biochemical": "Biochemical",
+  "biochemical.config.title": "Biochemical Config",
+  "biochemical.config.category.general": "General",
+  "biochemical.config.show_composition_details": "Show composition details",
+  "biochemical.config.show_processing_chains": "Show processing chains",
+  "biochemical.config.compact_viewer_text": "Use compact viewer text",
+  "biochemical.config.enable_viewer_integration_hints": "Show viewer integration hints"
+}
