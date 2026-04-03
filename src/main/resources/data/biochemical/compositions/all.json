@@ -1297,7 +1297,7 @@
     }
   },
   "minecraft:leaf_litter": {
-    "weight_kg": 150.0,
+    "weight_kg": 0.2,
     "components": {
       "water": 0.4,
       "cellulose": 0.25,
