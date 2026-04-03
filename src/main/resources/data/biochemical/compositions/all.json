@@ -1,0 +1,10 @@
+{
+  "minecraft:oak_log": {
+    "weight_kg": 700.0,
+    "components": {
+      "cellulose": 0.45,
+      "hemicellulose": 0.25,
+      "lignin": 0.30
+    }
+  }
+}

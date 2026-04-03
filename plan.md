@@ -18,7 +18,7 @@ The mod should feel like a coherent extension of Minecraft survival, not a separ
 - **Target platform:** Minecraft mod, Fabric 26.1.1
 - **Scope strategy:** preserve the full long-term fantasy, but ship it through small vertical slices
 - **Multiplayer stance:** single-player first in design assumptions; multiplayer compatibility can come later if it does not distort core systems
-- **First-playable scope:** one biome/theme set, one processing chain, one early progression loop
+- **First-playable scope:** molecular composition foundation for common items, one processing chain, one early progression loop
 - **Chemistry direction:** keep composition-aware items and processing as a core foundation
 - **Realism target:** science-inspired and readable, but simplified to fit Minecraft pacing and UI
 
@@ -26,21 +26,17 @@ The mod should feel like a coherent extension of Minecraft survival, not a separ
 
 ### 1. Matter transformation is the core fantasy
 
-Resources should feel like materials with structure, not just loot tiers. Biomass, fluids, and minerals should retain identity through harvesting, processing, and crafting.
+Resources should feel like materials with structure, not just loot tiers. Biomass, fluids, and minerals should retain identity through harvesting, processing, and crafting. Items have molecular compositions, and the crafting system is based on extracting the right molecules and combining them to make a new compound, and shaping that compound into desired items.
 
 ### 2. Minecraft-first readability
 
-The mod should respect Minecraft conventions: compact UI, clear item progression, block-based machines, and intuitive recipes. Science depth should be layered in without making the game feel like a lab simulator.
+The mod should respect Minecraft conventions: compact UI, clear item progression, block-based machines, and intuitive recipes. Science depth should be layered in.
 
 ### 3. Survival through processing
 
 The player should move from raw gathering to stable production. Early progress comes from collecting materials; mid-game progress comes from processing them into useful intermediates; late-game progress comes from automation.
 
-### 4. Ecology with grounded flavor
-
-The mod’s plants, resources, and biome ideas should evoke a plausible ecology inspired by Washington-derived environmental logic, while still fitting Minecraft’s stylized world.
-
-### 5. Automation supports progression
+### 4. Automation supports progression
 
 Machines should exist to deepen the material fantasy and to support an eventual high-tier objective. The automation layer should never feel detached from the survival and resource layer.
 
@@ -48,7 +44,7 @@ Machines should exist to deepen the material fantasy and to support an eventual 
 
 ### Early game
 
-- explore the starting area or biome theme
+- explore the starting area
 - harvest biomass, water, and basic mineral resources
 - collect composition-aware materials
 - craft the first tools and simple processing blocks
@@ -76,12 +72,9 @@ The current composition system should remain foundational.
 
 That means:
 
-- items can carry composition data
+- items can carry molecular composition data (percentages)
 - harvested materials preserve meaningful identity
-- stacks merge by compatible item and composition state
-- crafting and processing should transform matter rather than simply swap item IDs
-
-The UI may present simplified categories, but those categories should sit on top of composition-aware logic rather than replace it.
+- crafting and processing should transform matter through extraction and combination
 
 ### Harvesting and processing
 
@@ -89,21 +82,9 @@ Plants, blocks, and resources should be designed around a harvest-to-process pip
 
 Key goals:
 
-- meaningful drops from biomass and resource nodes
 - processing blocks that change material state
 - recipes that care about material identity and composition
 - progression from raw matter to useful intermediates
-
-### Ecology and growth
-
-Plants should not only differ cosmetically. Species, maturity, and seasonal state should affect what can be harvested and what composition is present.
-
-Key ecological goals:
-
-- seasonal or growth-state differences
-- harvest output tied to plant data
-- future support for dynamic growth systems
-- modular plant data so new species can be added without bespoke logic every time
 
 ### Energy and fuels
 
@@ -117,34 +98,12 @@ The goal is not strict scientific simulation. The goal is to make matter convers
 
 ## World and setting
 
-### World basis
-
-The mod can use an alien-leaning ecological theme while still drawing from familiar earth science logic.
-
-This gives the project three strengths:
-
-- grounded research inputs
-- stylized Minecraft presentation
-- a lore reason for recognizable-but-not-identical ecosystems
-
-### Biomes and resources
-
-Biomes or themed regions should be generated from coherent rules rather than decorative noise alone.
-
-The first playable only needs one thematic biome or one tightly defined resource set, but it should already demonstrate:
-
-- readable terrain or region identity
-- a coherent plant/resource community
-- meaningful resource constraints
-- at least one compact harvest-to-process-to-automation chain
-
 ## First playable target
 
 The first playable should stay deliberately narrow.
 
 ### Must include
 
-- one biome or region theme
 - one composition-aware biomass resource chain
 - one early processing block or machine
 - one simple automation loop
@@ -154,22 +113,11 @@ The first playable should stay deliberately narrow.
 ### Must not include yet
 
 - broad world overhaul systems
-- large numbers of biomes
 - complex chemistry coverage
 - full automation networks
 - multiplayer-specific architecture decisions that would slow the first playable
 
 ## Technical implementation strategy
-
-### Systems to preserve and build on
-
-- composition-aware items
-- runtime effective composition snapshots on items
-- stack merging by item identity plus compatible composition/resource sets
-- harvest contracts for plants and resources
-- season or growth foundations if already present
-
-These systems already support the intended material-heavy direction and should be refined, not discarded.
 
 ### Architecture direction to favor
 
@@ -190,21 +138,20 @@ That separation will make the mod easier to grow without turning harvesting, eco
 - composition-aware item data
 - custom resources and machine blocks
 - simple screen or HUD support for material data
-- world generation or biome hooks if needed later
+- world generation or resource placement hooks if needed later
 - save/load of machine and item state through standard Minecraft systems
 
 ## Production roadmap
 
 ### Phase A - Foundation and planning
 
-- lock the mod’s first biome/theme and first resource chain
+- lock the mod’s first first resource chain
 - define how much chemistry detail should be visible to the player early on
 - keep the composition system as a gameplay commitment
-- document the boundaries for harvesting, ecology, and automation
+- document the boundaries for automation
 
 ### Phase B - Vertical slice
 
-- one themed biome or resource region
 - one composition-aware biomass resource
 - one processing block
 - one small automation loop
@@ -244,7 +191,7 @@ That separation will make the mod easier to grow without turning harvesting, eco
 1. Lock the first resource chain and the first processing block.
 2. Decide how much composition detail is visible in early UI.
 3. Define the first automation loop around biomass processing.
-4. Keep the first biome or theme small enough to finish.
+4. Keep the first region or theme small enough to finish.
 5. Make sure future plant growth and resource expansion can plug into the same data model.
 
 ## Notes

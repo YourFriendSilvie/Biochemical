@@ -3,7 +3,8 @@
 	"package": "yourfriendsilver.biochemical.client.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"client": [
-		"ExampleClientMixin"
+		"MinecraftClientMixin",
+		"ItemTooltipMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
