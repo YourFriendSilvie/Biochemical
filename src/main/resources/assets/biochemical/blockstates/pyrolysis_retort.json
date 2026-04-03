@@ -1,0 +1,79 @@
+{
+  "variants": {
+    "charge=0,lit=false,ready=false": {
+      "model": "biochemical:block/pyrolysis_retort"
+    },
+    "charge=1,lit=false,ready=false": {
+      "model": "biochemical:block/pyrolysis_retort_loaded"
+    },
+    "charge=2,lit=false,ready=false": {
+      "model": "biochemical:block/pyrolysis_retort_loaded"
+    },
+    "charge=3,lit=false,ready=false": {
+      "model": "biochemical:block/pyrolysis_retort_loaded"
+    },
+    "charge=4,lit=false,ready=false": {
+      "model": "biochemical:block/pyrolysis_retort_loaded"
+    },
+    "charge=5,lit=false,ready=false": {
+      "model": "biochemical:block/pyrolysis_retort_loaded"
+    },
+    "charge=6,lit=false,ready=false": {
+      "model": "biochemical:block/pyrolysis_retort_loaded"
+    },
+    "charge=7,lit=false,ready=false": {
+      "model": "biochemical:block/pyrolysis_retort_loaded"
+    },
+    "charge=8,lit=false,ready=false": {
+      "model": "biochemical:block/pyrolysis_retort_loaded"
+    },
+    "charge=1,lit=true,ready=false": {
+      "model": "biochemical:block/pyrolysis_retort_lit"
+    },
+    "charge=2,lit=true,ready=false": {
+      "model": "biochemical:block/pyrolysis_retort_lit"
+    },
+    "charge=3,lit=true,ready=false": {
+      "model": "biochemical:block/pyrolysis_retort_lit"
+    },
+    "charge=4,lit=true,ready=false": {
+      "model": "biochemical:block/pyrolysis_retort_lit"
+    },
+    "charge=5,lit=true,ready=false": {
+      "model": "biochemical:block/pyrolysis_retort_lit"
+    },
+    "charge=6,lit=true,ready=false": {
+      "model": "biochemical:block/pyrolysis_retort_lit"
+    },
+    "charge=7,lit=true,ready=false": {
+      "model": "biochemical:block/pyrolysis_retort_lit"
+    },
+    "charge=8,lit=true,ready=false": {
+      "model": "biochemical:block/pyrolysis_retort_lit"
+    },
+    "charge=1,lit=false,ready=true": {
+      "model": "biochemical:block/pyrolysis_retort_ready"
+    },
+    "charge=2,lit=false,ready=true": {
+      "model": "biochemical:block/pyrolysis_retort_ready"
+    },
+    "charge=3,lit=false,ready=true": {
+      "model": "biochemical:block/pyrolysis_retort_ready"
+    },
+    "charge=4,lit=false,ready=true": {
+      "model": "biochemical:block/pyrolysis_retort_ready"
+    },
+    "charge=5,lit=false,ready=true": {
+      "model": "biochemical:block/pyrolysis_retort_ready"
+    },
+    "charge=6,lit=false,ready=true": {
+      "model": "biochemical:block/pyrolysis_retort_ready"
+    },
+    "charge=7,lit=false,ready=true": {
+      "model": "biochemical:block/pyrolysis_retort_ready"
+    },
+    "charge=8,lit=false,ready=true": {
+      "model": "biochemical:block/pyrolysis_retort_ready"
+    }
+  }
+}

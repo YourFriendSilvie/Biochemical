@@ -14,8 +14,21 @@ public final class BiochemicalCreativeTabs {
         Identifier.fromNamespaceAndPath(BiochemicalMod.MOD_ID, "biochemical"),
         CreativeModeTab.builder(CreativeModeTab.Row.TOP, 0)
             .title(Component.translatable("itemGroup.biochemical"))
-            .icon(() -> new ItemStack(BiochemicalItems.OAK_BARK))
+            .icon(() -> new ItemStack(BiochemicalItems.SHREDDER))
             .displayItems((parameters, output) -> {
+                output.accept(BiochemicalItems.SHREDDER);
+                output.accept(BiochemicalItems.DRYER);
+                output.accept(BiochemicalItems.MILLER);
+                output.accept(BiochemicalItems.FRACTIONATION_REACTOR);
+                output.accept(BiochemicalItems.PYROLYSIS_RETORT);
+                output.accept(BiochemicalItems.COARSE_BIOMASS);
+                output.accept(BiochemicalItems.DRY_BIOMASS);
+                output.accept(BiochemicalItems.WOOD_FLOUR);
+                output.accept(BiochemicalItems.CELLULOSE_FIBER);
+                output.accept(BiochemicalItems.HEMICELLULOSE_PULP);
+                output.accept(BiochemicalItems.LIGNIN_RESIN);
+                output.accept(BiochemicalItems.BIOMASS_EXTRACTIVES);
+                output.accept(BiochemicalItems.BIOCHAR);
                 output.accept(BiochemicalItems.OAK_BARK);
                 output.accept(BiochemicalItems.BIRCH_BARK);
                 output.accept(BiochemicalItems.SPRUCE_BARK);

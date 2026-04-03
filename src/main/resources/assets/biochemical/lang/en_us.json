@@ -1,4 +1,17 @@
 {
+  "block.biochemical.shredder": "Shredder",
+  "block.biochemical.dryer": "Dryer",
+  "block.biochemical.miller": "Miller",
+  "block.biochemical.fractionation_reactor": "Fractionation Reactor",
+  "block.biochemical.pyrolysis_retort": "Pyrolysis Retort",
+  "item.biochemical.coarse_biomass": "Coarse Biomass",
+  "item.biochemical.dry_biomass": "Dry Biomass",
+  "item.biochemical.wood_flour": "Wood Flour",
+  "item.biochemical.cellulose_fiber": "Cellulose Fiber",
+  "item.biochemical.hemicellulose_pulp": "Hemicellulose Pulp",
+  "item.biochemical.lignin_resin": "Lignin Resin",
+  "item.biochemical.biomass_extractives": "Biomass Extractives",
+  "item.biochemical.biochar": "Biochar",
   "item.biochemical.oak_bark": "Oak Bark",
   "item.biochemical.birch_bark": "Birch Bark",
   "item.biochemical.spruce_bark": "Spruce Bark",
@@ -14,5 +27,11 @@
   "biochemical.config.show_composition_details": "Show composition details",
   "biochemical.config.show_processing_chains": "Show processing chains",
   "biochemical.config.compact_viewer_text": "Use compact viewer text",
-  "biochemical.config.enable_viewer_integration_hints": "Show viewer integration hints"
+  "biochemical.config.enable_viewer_integration_hints": "Show viewer integration hints",
+  "biochemical.tooltip.shredder": "Right-click with wood, bark, or plant matter to make coarse biomass.",
+  "biochemical.tooltip.dryer": "Dry coarse biomass into a low-moisture feedstock.",
+  "biochemical.tooltip.miller": "Mill dry biomass into fine wood flour.",
+  "biochemical.tooltip.fractionation_reactor": "Split wood flour into cellulose, hemicellulose, lignin, and extractives.",
+  "biochemical.tooltip.pyrolysis_retort.insert": "Load biomass extractives, then ignite it with Flint and Steel.",
+  "biochemical.tooltip.pyrolysis_retort.collect": "Use an empty hand to collect finished biochar."
 }

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "iii",
+    "bcb",
+    "iii"
+  ],
+  "key": {
+    "i": "minecraft:iron_ingot",
+    "b": "minecraft:brick",
+    "c": "minecraft:barrel"
+  },
+  "result": {
+    "id": "biochemical:pyrolysis_retort"
+  }
+}

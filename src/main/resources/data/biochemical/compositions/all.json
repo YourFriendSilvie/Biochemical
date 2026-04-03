@@ -1589,5 +1589,553 @@
       "lignin": 0.01,
       "indoleacetic_acid": 0.01
     }
+  },
+  "biochemical:coarse_biomass": {
+    "weight_kg": 25.0,
+    "components": {
+      "cellulose": 0.35,
+      "hemicellulose": 0.24,
+      "water": 0.2,
+      "lignin": 0.16,
+      "glucose": 0.03,
+      "tannic_acid": 0.02
+    }
+  },
+  "biochemical:dry_biomass": {
+    "weight_kg": 20.5,
+    "components": {
+      "cellulose": 0.427,
+      "hemicellulose": 0.293,
+      "lignin": 0.195,
+      "water": 0.024,
+      "glucose": 0.037,
+      "tannic_acid": 0.024
+    }
+  },
+  "biochemical:wood_flour": {
+    "weight_kg": 20.5,
+    "components": {
+      "cellulose": 0.427,
+      "hemicellulose": 0.293,
+      "lignin": 0.195,
+      "water": 0.024,
+      "glucose": 0.037,
+      "tannic_acid": 0.024
+    }
+  },
+  "biochemical:cellulose_fiber": {
+    "weight_kg": 8.8,
+    "components": {
+      "cellulose": 1.0
+    }
+  },
+  "biochemical:hemicellulose_pulp": {
+    "weight_kg": 6.1,
+    "components": {
+      "hemicellulose": 1.0
+    }
+  },
+  "biochemical:lignin_resin": {
+    "weight_kg": 4.2,
+    "components": {
+      "lignin": 1.0
+    }
+  },
+  "biochemical:biomass_extractives": {
+    "weight_kg": 1.9,
+    "components": {
+      "water": 0.55,
+      "glucose": 0.25,
+      "tannic_acid": 0.2
+    }
+  },
+  "biochemical:biochar": {
+    "weight_kg": 12.0,
+    "components": {
+      "carbon": 0.82,
+      "ash": 0.12,
+      "water": 0.06
+    }
+  },
+  "minecraft:sand": {
+    "weight_kg": 1600.0,
+    "components": {
+      "silicon_dioxide": 0.98,
+      "calcium_carbonate": 0.01,
+      "water": 0.01
+    }
+  },
+  "minecraft:red_sand": {
+    "weight_kg": 1600.0,
+    "components": {
+      "silicon_dioxide": 0.95,
+      "hematite": 0.04,
+      "water": 0.01
+    }
+  },
+  "minecraft:gravel": {
+    "weight_kg": 1520.0,
+    "components": {
+      "silicon_dioxide": 0.7,
+      "aluminum_oxide": 0.15,
+      "calcium_carbonate": 0.1,
+      "water": 0.05
+    }
+  },
+  "minecraft:podzol": {
+    "weight_kg": 1050.0,
+    "components": {
+      "water": 0.4,
+      "humic_acid": 0.25,
+      "fulvic_acid": 0.15,
+      "cellulose": 0.1,
+      "lignin": 0.1
+    }
+  },
+  "minecraft:mycelium": {
+    "weight_kg": 1000.0,
+    "components": {
+      "water": 0.45,
+      "chitin": 0.25,
+      "beta_glucan": 0.15,
+      "humic_acid": 0.1,
+      "trehalose": 0.05
+    }
+  },
+  "minecraft:coarse_dirt": {
+    "weight_kg": 1300.0,
+    "components": {
+      "silicon_dioxide": 0.55,
+      "water": 0.25,
+      "aluminum_oxide": 0.13,
+      "calcium_carbonate": 0.05,
+      "humic_acid": 0.02
+    }
+  },
+  "minecraft:stone": {
+    "weight_kg": 2500.0,
+    "components": {
+      "silicon_dioxide": 0.65,
+      "aluminum_oxide": 0.15,
+      "calcium_oxide": 0.08,
+      "iron_oxide": 0.07,
+      "magnesium_oxide": 0.05
+    }
+  },
+  "minecraft:cobblestone": {
+    "weight_kg": 2400.0,
+    "components": {
+      "silicon_dioxide": 0.64,
+      "aluminum_oxide": 0.15,
+      "water": 0.08,
+      "calcium_oxide": 0.07,
+      "iron_oxide": 0.06
+    }
+  },
+  "minecraft:granite": {
+    "weight_kg": 2650.0,
+    "components": {
+      "silicon_dioxide": 0.72,
+      "aluminum_oxide": 0.14,
+      "potassium_oxide": 0.05,
+      "sodium_oxide": 0.04,
+      "iron_oxide": 0.05
+    }
+  },
+  "minecraft:diorite": {
+    "weight_kg": 2700.0,
+    "components": {
+      "silicon_dioxide": 0.55,
+      "aluminum_oxide": 0.18,
+      "calcium_oxide": 0.1,
+      "sodium_oxide": 0.09,
+      "iron_oxide": 0.08
+    }
+  },
+  "minecraft:andesite": {
+    "weight_kg": 2600.0,
+    "components": {
+      "silicon_dioxide": 0.6,
+      "aluminum_oxide": 0.17,
+      "iron_oxide": 0.09,
+      "calcium_oxide": 0.07,
+      "sodium_oxide": 0.07
+    }
+  },
+  "minecraft:tuff": {
+    "weight_kg": 2300.0,
+    "components": {
+      "silicon_dioxide": 0.5,
+      "aluminum_oxide": 0.2,
+      "iron_oxide": 0.15,
+      "calcium_oxide": 0.1,
+      "potassium_oxide": 0.05
+    }
+  },
+  "minecraft:deepslate": {
+    "weight_kg": 2900.0,
+    "components": {
+      "silicon_dioxide": 0.52,
+      "iron_oxide": 0.18,
+      "aluminum_oxide": 0.12,
+      "magnesium_oxide": 0.1,
+      "calcium_oxide": 0.08
+    }
+  },
+  "minecraft:calcite": {
+    "weight_kg": 2700.0,
+    "components": {
+      "calcium_carbonate": 0.98,
+      "magnesium_carbonate": 0.015,
+      "silicon_dioxide": 0.005
+    }
+  },
+  "minecraft:dripstone_block": {
+    "weight_kg": 2500.0,
+    "components": {
+      "calcium_carbonate": 0.85,
+      "silicon_dioxide": 0.1,
+      "aluminum_oxide": 0.03,
+      "water": 0.02
+    }
+  },
+  "minecraft:coal_ore": {
+    "weight_kg": 2400.0,
+    "components": {
+      "silicon_dioxide": 0.6,
+      "carbon_organic": 0.3,
+      "sulfur": 0.05,
+      "aluminum_oxide": 0.05
+    }
+  },
+  "minecraft:iron_ore": {
+    "weight_kg": 3000.0,
+    "components": {
+      "silicon_dioxide": 0.55,
+      "hematite": 0.35,
+      "aluminum_oxide": 0.1
+    }
+  },
+  "minecraft:copper_ore": {
+    "weight_kg": 2900.0,
+    "components": {
+      "silicon_dioxide": 0.5,
+      "chalcopyrite": 0.4,
+      "aluminum_oxide": 0.1
+    }
+  },
+  "minecraft:gold_ore": {
+    "weight_kg": 3800.0,
+    "components": {
+      "silicon_dioxide": 0.6,
+      "aurum": 0.3,
+      "aluminum_oxide": 0.1
+    }
+  },
+  "minecraft:redstone_ore": {
+    "weight_kg": 3200.0,
+    "components": {
+      "silicon_dioxide": 0.5,
+      "cuprite": 0.3,
+      "mercury_sulfide": 0.15,
+      "potassium_oxide": 0.05
+    }
+  },
+  "minecraft:lapis_ore": {
+    "weight_kg": 2800.0,
+    "components": {
+      "silicon_dioxide": 0.45,
+      "lazurite": 0.4,
+      "calcite": 0.1,
+      "pyrite": 0.05
+    }
+  },
+  "minecraft:diamond_ore": {
+    "weight_kg": 2600.0,
+    "components": {
+      "silicon_dioxide": 0.9,
+      "carbon_crystalline": 0.08,
+      "magnesium_oxide": 0.02
+    }
+  },
+  "minecraft:emerald_ore": {
+    "weight_kg": 2650.0,
+    "components": {
+      "silicon_dioxide": 0.85,
+      "beryl": 0.12,
+      "chromium_oxide": 0.03
+    }
+  },
+  "minecraft:amethyst_block": {
+    "weight_kg": 2650.0,
+    "components": {
+      "silicon_dioxide": 0.995,
+      "iron_oxide": 0.004,
+      "manganese_oxide": 0.001
+    }
+  },
+  "minecraft:sandstone": {
+    "weight_kg": 2300.0,
+    "components": {
+      "silicon_dioxide": 0.85,
+      "calcium_carbonate": 0.1,
+      "aluminum_oxide": 0.05
+    }
+  },
+  "minecraft:red_sandstone": {
+    "weight_kg": 2300.0,
+    "components": {
+      "silicon_dioxide": 0.82,
+      "hematite": 0.08,
+      "calcium_carbonate": 0.07,
+      "aluminum_oxide": 0.03
+    }
+  },
+  "minecraft:clay": {
+    "weight_kg": 1600.0,
+    "components": {
+      "kaolinite": 0.6,
+      "water": 0.35,
+      "silicon_dioxide": 0.05
+    }
+  },
+  "minecraft:terracotta": {
+    "weight_kg": 2100.0,
+    "components": {
+      "aluminum_oxide": 0.45,
+      "silicon_dioxide": 0.45,
+      "iron_oxide": 0.1
+    }
+  },
+  "minecraft:obsidian": {
+    "weight_kg": 2600.0,
+    "components": {
+      "silicon_dioxide": 0.75,
+      "magnesium_oxide": 0.15,
+      "iron_oxide": 0.1
+    }
+  },
+  "minecraft:magma_block": {
+    "weight_kg": 2200.0,
+    "components": {
+      "silicon_dioxide": 0.5,
+      "sulfur": 0.25,
+      "iron_oxide": 0.15,
+      "carbon_dioxide": 0.1
+    }
+  },
+  "minecraft:ice": {
+    "weight_kg": 917.0,
+    "components": {
+      "water": 0.98,
+      "nitrogen": 0.015,
+      "oxygen": 0.005
+    }
+  },
+  "minecraft:packed_ice": {
+    "weight_kg": 940.0,
+    "components": {
+      "water": 0.995,
+      "nitrogen": 0.004,
+      "oxygen": 0.001
+    }
+  },
+  "minecraft:blue_ice": {
+    "weight_kg": 980.0,
+    "components": {
+      "water": 1.0
+    }
+  },
+  "minecraft:iron_ingot": {
+    "weight_kg": 1.0,
+    "components": {
+      "iron": 0.99,
+      "carbon": 0.01
+    }
+  },
+  "minecraft:copper_ingot": {
+    "weight_kg": 1.0,
+    "components": {
+      "copper": 1.0
+    }
+  },
+  "minecraft:gold_ingot": {
+    "weight_kg": 1.0,
+    "components": {
+      "gold": 1.0
+    }
+  },
+  "minecraft:raw_iron": {
+    "weight_kg": 1.0,
+    "components": {
+      "hematite": 0.85,
+      "silicon_dioxide": 0.15
+    }
+  },
+  "minecraft:raw_copper": {
+    "weight_kg": 1.0,
+    "components": {
+      "chalcopyrite": 0.8,
+      "silicon_dioxide": 0.2
+    }
+  },
+  "minecraft:raw_gold": {
+    "weight_kg": 1.0,
+    "components": {
+      "gold": 0.75,
+      "silicon_dioxide": 0.25
+    }
+  },
+  "minecraft:kelp": {
+    "weight_kg": 0.5,
+    "components": {
+      "water": 0.85,
+      "alginic_acid": 0.06,
+      "cellulose": 0.04,
+      "iodine": 0.03,
+      "potassium_chloride": 0.02
+    }
+  },
+  "minecraft:dried_kelp_block": {
+    "weight_kg": 250.0,
+    "components": {
+      "alginic_acid": 0.35,
+      "cellulose": 0.25,
+      "iodine": 0.15,
+      "potassium_chloride": 0.15,
+      "water": 0.1
+    }
+  },
+  "minecraft:sea_pickle": {
+    "weight_kg": 0.4,
+    "components": {
+      "water": 0.9,
+      "luciferin": 0.05,
+      "cellulose": 0.03,
+      "sodium_chloride": 0.02
+    }
+  },
+  "minecraft:coal": {
+    "weight_kg": 1.0,
+    "components": {
+      "carbon": 0.9,
+      "sulfur": 0.07,
+      "water": 0.03
+    }
+  },
+  "minecraft:charcoal": {
+    "weight_kg": 1.0,
+    "components": {
+      "carbon": 0.98,
+      "ash": 0.02
+    }
+  },
+  "minecraft:diamond": {
+    "weight_kg": 1.0,
+    "components": {
+      "diamond": 1.0
+    }
+  },
+  "minecraft:emerald": {
+    "weight_kg": 1.0,
+    "components": {
+      "beryl": 0.98,
+      "chromium_oxide": 0.02
+    }
+  },
+  "minecraft:lapis_lazuli": {
+    "weight_kg": 1.0,
+    "components": {
+      "lazurite": 0.9,
+      "pyrite": 0.05,
+      "calcite": 0.05
+    }
+  },
+  "minecraft:amethyst_shard": {
+    "weight_kg": 0.5,
+    "components": {
+      "silicon_dioxide": 0.999,
+      "iron_oxide": 0.001
+    }
+  },
+  "minecraft:tube_coral_block": {
+    "weight_kg": 1500.0,
+    "components": {
+      "calcium_carbonate": 0.9,
+      "gorgonin": 0.05,
+      "water": 0.04,
+      "blue_phycocyanin": 0.01
+    }
+  },
+  "minecraft:brain_coral_block": {
+    "weight_kg": 1500.0,
+    "components": {
+      "calcium_carbonate": 0.9,
+      "gorgonin": 0.05,
+      "water": 0.04,
+      "pink_carotenoid": 0.01
+    }
+  },
+  "minecraft:bubble_coral_block": {
+    "weight_kg": 1500.0,
+    "components": {
+      "calcium_carbonate": 0.9,
+      "gorgonin": 0.05,
+      "water": 0.04,
+      "magenta_phycoerythrin": 0.01
+    }
+  },
+  "minecraft:fire_coral_block": {
+    "weight_kg": 1500.0,
+    "components": {
+      "calcium_carbonate": 0.9,
+      "gorgonin": 0.05,
+      "water": 0.04,
+      "red_astaxanthin": 0.01
+    }
+  },
+  "minecraft:horn_coral_block": {
+    "weight_kg": 1500.0,
+    "components": {
+      "calcium_carbonate": 0.9,
+      "gorgonin": 0.05,
+      "water": 0.04,
+      "yellow_peridinin": 0.01
+    }
+  },
+  "minecraft:dead_tube_coral_block": {
+    "weight_kg": 1450.0,
+    "components": {
+      "calcium_carbonate": 0.99,
+      "silicon_dioxide": 0.01
+    }
+  },
+  "minecraft:dead_brain_coral_block": {
+    "weight_kg": 1450.0,
+    "components": {
+      "calcium_carbonate": 0.99,
+      "silicon_dioxide": 0.01
+    }
+  },
+  "minecraft:dead_bubble_coral_block": {
+    "weight_kg": 1450.0,
+    "components": {
+      "calcium_carbonate": 0.99,
+      "silicon_dioxide": 0.01
+    }
+  },
+  "minecraft:dead_fire_coral_block": {
+    "weight_kg": 1450.0,
+    "components": {
+      "calcium_carbonate": 0.99,
+      "silicon_dioxide": 0.01
+    }
+  },
+  "minecraft:dead_horn_coral_block": {
+    "weight_kg": 1450.0,
+    "components": {
+      "calcium_carbonate": 0.99,
+      "silicon_dioxide": 0.01
+    }
   }
 }

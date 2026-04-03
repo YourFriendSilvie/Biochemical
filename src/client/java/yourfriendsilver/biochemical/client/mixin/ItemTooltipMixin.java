@@ -23,7 +23,12 @@ import java.util.function.Consumer;
 
 @Mixin(Item.class)
 public abstract class ItemTooltipMixin {
-    @Inject(method = "appendHoverText", at = @At("TAIL"))
+    @Inject(
+        method = "appendHoverText(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/Item$TooltipContext;Lnet/minecraft/world/item/component/TooltipDisplay;Ljava/util/function/Consumer;Lnet/minecraft/world/item/TooltipFlag;)V",
+        at = @At("TAIL"),
+        remap = false
+    )
+    @SuppressWarnings("unused")
     private void biochemical$appendCompositionTooltip(ItemStack stack, Item.TooltipContext tooltipContext, TooltipDisplay tooltipDisplay, Consumer<Component> tooltipAdder, TooltipFlag tooltipFlag, CallbackInfo callbackInfo) {
         if (!biochemical$isShiftDown()) {
             return;

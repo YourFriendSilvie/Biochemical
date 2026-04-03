@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "sis",
+    "gbg",
+    "sis"
+  ],
+  "key": {
+    "s": "minecraft:smooth_stone",
+    "i": "minecraft:iron_ingot",
+    "g": "minecraft:grindstone",
+    "b": "minecraft:bucket"
+  },
+  "result": {
+    "id": "biochemical:miller"
+  }
+}

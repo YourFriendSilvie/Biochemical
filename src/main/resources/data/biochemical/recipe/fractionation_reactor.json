@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "igi",
+    "cbc",
+    "igi"
+  ],
+  "key": {
+    "i": "minecraft:iron_ingot",
+    "g": "minecraft:glass_pane",
+    "c": "minecraft:copper_ingot",
+    "b": "minecraft:bucket"
+  },
+  "result": {
+    "id": "biochemical:fractionation_reactor"
+  }
+}

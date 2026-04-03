@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:flowers",
+    "#minecraft:leaves",
+    "#minecraft:saplings",
+    "minecraft:bamboo",
+    "minecraft:cactus",
+    "minecraft:dried_kelp",
+    "minecraft:dried_kelp_block",
+    "minecraft:glow_berries",
+    "minecraft:kelp",
+    "minecraft:moss_block",
+    "minecraft:moss_carpet",
+    "minecraft:sugar_cane",
+    "minecraft:vine"
+  ]
+}

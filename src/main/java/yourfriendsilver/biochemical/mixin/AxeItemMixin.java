@@ -20,12 +20,14 @@ public class AxeItemMixin {
     @Unique
     private static final ThreadLocal<Block> biochemical$clickedBlock = new ThreadLocal<>();
 
-    @Inject(method = "useOn", at = @At("HEAD"))
+    @Inject(method = "useOn(Lnet/minecraft/world/item/context/UseOnContext;)Lnet/minecraft/world/InteractionResult;", at = @At("HEAD"), remap = false)
+    @SuppressWarnings("unused")
     private void biochemical$captureClickedBlock(UseOnContext context, CallbackInfoReturnable<InteractionResult> cir) {
         biochemical$clickedBlock.set(context.getLevel().getBlockState(context.getClickedPos()).getBlock());
     }
 
-    @Inject(method = "useOn", at = @At("RETURN"))
+    @Inject(method = "useOn(Lnet/minecraft/world/item/context/UseOnContext;)Lnet/minecraft/world/InteractionResult;", at = @At("RETURN"), remap = false)
+    @SuppressWarnings("unused")
     private void biochemical$dropBark(UseOnContext context, CallbackInfoReturnable<InteractionResult> cir) {
         try {
             if (!cir.getReturnValue().consumesAction()) {

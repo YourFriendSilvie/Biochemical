@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "biochemical:oak_bark",
+    "biochemical:birch_bark",
+    "biochemical:spruce_bark",
+    "biochemical:jungle_bark",
+    "biochemical:dark_oak_bark",
+    "biochemical:acacia_bark",
+    "biochemical:cherry_bark",
+    "biochemical:mangrove_bark",
+    "biochemical:pale_oak_bark"
+  ]
+}

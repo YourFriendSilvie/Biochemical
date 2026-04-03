@@ -2,6 +2,8 @@ package com.yourfriendsilver.biochemical;
 
 import com.yourfriendsilver.biochemical.composition.CompositionComponentTypes;
 import com.yourfriendsilver.biochemical.composition.CompositionManager;
+import com.yourfriendsilver.biochemical.block.BiochemicalBlocks;
+import com.yourfriendsilver.biochemical.block.entity.BiochemicalBlockEntities;
 import com.yourfriendsilver.biochemical.item.BiochemicalCreativeTabs;
 import com.yourfriendsilver.biochemical.item.BiochemicalItems;
 import net.fabricmc.api.ModInitializer;
@@ -16,6 +18,8 @@ public class BiochemicalMod implements ModInitializer {
 
     @Override
     public void onInitialize() {
+        BiochemicalBlocks.initialize();
+        BiochemicalBlockEntities.initialize();
         BiochemicalItems.initialize();
         BiochemicalCreativeTabs.initialize();
         CompositionComponentTypes.initialize();
