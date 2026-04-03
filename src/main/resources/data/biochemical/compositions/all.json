@@ -1,151 +1,1593 @@
-{ 
-   "minecraft:oak_log": { 
-     "weight_kg": 750.0, 
-     "components": { 
-       "water": 0.50, 
-       "cellulose": 0.20, 
-       "hemicellulose": 0.12, 
-       "lignin": 0.10,
-       "tannic_acid": 0.06,
-       "glucose": 0.006,
-       "oleic_acid": 0.005,
-       "calcium_carbonate": 0.005,
-       "xylose": 0.003,
-       "quercetin": 0.001
-     } 
-   },
-   "minecraft:oak_wood": { 
-     "weight_kg": 750.0, 
-     "components": { 
-       "water": 0.50, 
-       "cellulose": 0.20, 
-       "hemicellulose": 0.12, 
-       "lignin": 0.10,
-       "tannic_acid": 0.06,
-       "glucose": 0.006,
-       "oleic_acid": 0.005,
-       "calcium_carbonate": 0.005,
-       "xylose": 0.003,
-       "quercetin": 0.001
-     } 
-   },
-   "minecraft:stripped_oak_log": { 
-     "weight_kg": 675.0, 
-     "components": { 
-       "water": 0.511, 
-       "cellulose": 0.207, 
-       "hemicellulose": 0.125, 
-       "lignin": 0.101,
-       "tannic_acid": 0.037,
-       "glucose": 0.006,
-       "oleic_acid": 0.005,
-       "calcium_carbonate": 0.004,
-       "xylose": 0.003,
-       "quercetin": 0.001
-     } 
-   },
-   "minecraft:stripped_oak_wood": { 
-     "weight_kg": 675.0, 
-     "components": { 
-       "water": 0.511, 
-       "cellulose": 0.207, 
-       "hemicellulose": 0.125, 
-       "lignin": 0.101,
-       "tannic_acid": 0.037,
-       "glucose": 0.006,
-       "oleic_acid": 0.005,
-       "calcium_carbonate": 0.004,
-       "xylose": 0.003,
-       "quercetin": 0.001
-     } 
-   },
-   "biochemical:oak_bark": { 
-     "weight_kg": 75.0, 
-     "components": { 
-       "water": 0.400, 
-       "tannic_acid": 0.268, 
-       "cellulose": 0.133, 
-       "lignin": 0.093,
-       "hemicellulose": 0.080,
-       "calcium_carbonate": 0.013,
-       "quercetin": 0.007,
-       "oleic_acid": 0.003,
-       "glucose": 0.002,
-       "xylose": 0.001
-     } 
-   },
-   "minecraft:birch_log": { 
-     "weight_kg": 650.0, 
-     "components": { 
-       "water": 0.45, 
-       "cellulose": 0.23, 
-       "hemicellulose": 0.15, 
-       "lignin": 0.11,
-       "betulin": 0.018,
-       "xylose": 0.015,
-       "catechin": 0.009,
-       "linoleic_acid": 0.008,
-       "glucose": 0.008,
-       "calcium_carbonate": 0.002
-     } 
-   },
-   "minecraft:birch_wood": { 
-     "weight_kg": 650.0, 
-     "components": { 
-       "water": 0.45, 
-       "cellulose": 0.23, 
-       "hemicellulose": 0.15, 
-       "lignin": 0.11,
-       "betulin": 0.018,
-       "xylose": 0.015,
-       "catechin": 0.009,
-       "linoleic_acid": 0.008,
-       "glucose": 0.008,
-       "calcium_carbonate": 0.002
-     } 
-   },
-   "minecraft:stripped_birch_log": { 
-     "weight_kg": 585.0, 
-     "components": { 
-       "water": 0.466, 
-       "cellulose": 0.242, 
-       "hemicellulose": 0.155, 
-       "lignin": 0.105,
-       "xylose": 0.016,
-       "glucose": 0.008,
-       "linoleic_acid": 0.005,
-       "catechin": 0.002,
-       "calcium_carbonate": 0.001
-     } 
-   },
-   "minecraft:stripped_birch_wood": { 
-     "weight_kg": 585.0, 
-     "components": { 
-       "water": 0.466, 
-       "cellulose": 0.242, 
-       "hemicellulose": 0.155, 
-       "lignin": 0.105,
-       "xylose": 0.016,
-       "glucose": 0.008,
-       "linoleic_acid": 0.005,
-       "catechin": 0.002,
-       "calcium_carbonate": 0.001
-     } 
-   },
-   "biochemical:birch_bark": { 
-     "weight_kg": 65.0, 
-     "components": { 
-       "water": 0.307, 
-       "betulin": 0.180, 
-       "lignin": 0.155, 
-       "cellulose": 0.122,
-       "hemicellulose": 0.105,
-       "catechin": 0.072,
-       "linoleic_acid": 0.035,
-       "calcium_carbonate": 0.010,
-       "glucose": 0.008,
-       "xylose": 0.006
-     } 
-   }
- 
- }
+{
+  "minecraft:oak_leaves": {
+    "weight_kg": 250.0,
+    "components": {
+      "water": 0.6,
+      "cellulose": 0.12,
+      "hemicellulose": 0.08,
+      "tannic_acid": 0.08,
+      "lignin": 0.05,
+      "calcium_carbonate": 0.05,
+      "chlorophyll": 0.01,
+      "isoprene": 0.01
+    }
+  },
+  "minecraft:oak_log": {
+    "weight_kg": 750.0,
+    "components": {
+      "water": 0.5,
+      "cellulose": 0.2,
+      "hemicellulose": 0.12,
+      "lignin": 0.1,
+      "tannic_acid": 0.06,
+      "glucose": 0.006,
+      "oleic_acid": 0.005,
+      "calcium_carbonate": 0.005,
+      "xylose": 0.003,
+      "quercetin": 0.001
+    }
+  },
+  "minecraft:oak_wood": {
+    "weight_kg": 750.0,
+    "components": {
+      "water": 0.5,
+      "cellulose": 0.2,
+      "hemicellulose": 0.12,
+      "lignin": 0.1,
+      "tannic_acid": 0.06,
+      "glucose": 0.006,
+      "oleic_acid": 0.005,
+      "calcium_carbonate": 0.005,
+      "xylose": 0.003,
+      "quercetin": 0.001
+    }
+  },
+  "minecraft:stripped_oak_log": {
+    "weight_kg": 675.0,
+    "components": {
+      "water": 0.511,
+      "cellulose": 0.207,
+      "hemicellulose": 0.125,
+      "lignin": 0.101,
+      "tannic_acid": 0.037,
+      "glucose": 0.006,
+      "oleic_acid": 0.005,
+      "calcium_carbonate": 0.004,
+      "xylose": 0.003,
+      "quercetin": 0.001
+    }
+  },
+  "minecraft:stripped_oak_wood": {
+    "weight_kg": 675.0,
+    "components": {
+      "water": 0.511,
+      "cellulose": 0.207,
+      "hemicellulose": 0.125,
+      "lignin": 0.101,
+      "tannic_acid": 0.037,
+      "glucose": 0.006,
+      "oleic_acid": 0.005,
+      "calcium_carbonate": 0.004,
+      "xylose": 0.003,
+      "quercetin": 0.001
+    }
+  },
+  "biochemical:oak_bark": {
+    "weight_kg": 75.0,
+    "components": {
+      "water": 0.4,
+      "tannic_acid": 0.268,
+      "cellulose": 0.133,
+      "lignin": 0.093,
+      "hemicellulose": 0.08,
+      "calcium_carbonate": 0.013,
+      "quercetin": 0.007,
+      "oleic_acid": 0.003,
+      "glucose": 0.002,
+      "xylose": 0.001
+    }
+  },
+  "minecraft:birch_leaves": {
+    "weight_kg": 250.0,
+    "components": {
+      "water": 0.65,
+      "cellulose": 0.12,
+      "hemicellulose": 0.08,
+      "betulin": 0.05,
+      "lignin": 0.04,
+      "catechin": 0.03,
+      "ascorbic_acid": 0.02,
+      "chlorophyll": 0.01
+    }
+  },
+  "minecraft:birch_log": {
+    "weight_kg": 650.0,
+    "components": {
+      "water": 0.45,
+      "cellulose": 0.23,
+      "hemicellulose": 0.15,
+      "lignin": 0.11,
+      "betulin": 0.018,
+      "xylose": 0.015,
+      "catechin": 0.009,
+      "linoleic_acid": 0.008,
+      "glucose": 0.008,
+      "calcium_carbonate": 0.002
+    }
+  },
+  "minecraft:birch_wood": {
+    "weight_kg": 650.0,
+    "components": {
+      "water": 0.45,
+      "cellulose": 0.23,
+      "hemicellulose": 0.15,
+      "lignin": 0.11,
+      "betulin": 0.018,
+      "xylose": 0.015,
+      "catechin": 0.009,
+      "linoleic_acid": 0.008,
+      "glucose": 0.008,
+      "calcium_carbonate": 0.002
+    }
+  },
+  "minecraft:stripped_birch_log": {
+    "weight_kg": 585.0,
+    "components": {
+      "water": 0.466,
+      "cellulose": 0.242,
+      "hemicellulose": 0.155,
+      "lignin": 0.105,
+      "xylose": 0.016,
+      "glucose": 0.008,
+      "linoleic_acid": 0.005,
+      "catechin": 0.002,
+      "calcium_carbonate": 0.001
+    }
+  },
+  "minecraft:stripped_birch_wood": {
+    "weight_kg": 585.0,
+    "components": {
+      "water": 0.466,
+      "cellulose": 0.242,
+      "hemicellulose": 0.155,
+      "lignin": 0.105,
+      "xylose": 0.016,
+      "glucose": 0.008,
+      "linoleic_acid": 0.005,
+      "catechin": 0.002,
+      "calcium_carbonate": 0.001
+    }
+  },
+  "biochemical:birch_bark": {
+    "weight_kg": 65.0,
+    "components": {
+      "water": 0.307,
+      "betulin": 0.18,
+      "lignin": 0.155,
+      "cellulose": 0.122,
+      "hemicellulose": 0.105,
+      "catechin": 0.072,
+      "linoleic_acid": 0.035,
+      "calcium_carbonate": 0.01,
+      "glucose": 0.008,
+      "xylose": 0.006
+    }
+  },
+  "minecraft:spruce_leaves": {
+    "weight_kg": 300.0,
+    "components": {
+      "water": 0.5,
+      "cellulose": 0.15,
+      "hemicellulose": 0.1,
+      "lignin": 0.08,
+      "alpha_pinene": 0.06,
+      "nonacosane": 0.05,
+      "ascorbic_acid": 0.05,
+      "chlorophyll": 0.01
+    }
+  },
+  "minecraft:spruce_log": {
+    "weight_kg": 700.0,
+    "components": {
+      "water": 0.5,
+      "cellulose": 0.21,
+      "lignin": 0.14,
+      "hemicellulose": 0.12,
+      "alpha_pinene": 0.012,
+      "abietic_acid": 0.005,
+      "piceatannol": 0.005,
+      "mannose": 0.005,
+      "glucose": 0.002,
+      "calcium_carbonate": 0.001
+    }
+  },
+  "minecraft:spruce_wood": {
+    "weight_kg": 700.0,
+    "components": {
+      "water": 0.5,
+      "cellulose": 0.21,
+      "lignin": 0.14,
+      "hemicellulose": 0.12,
+      "alpha_pinene": 0.012,
+      "abietic_acid": 0.005,
+      "piceatannol": 0.005,
+      "mannose": 0.005,
+      "glucose": 0.002,
+      "calcium_carbonate": 0.001
+    }
+  },
+  "minecraft:stripped_spruce_log": {
+    "weight_kg": 630.0,
+    "components": {
+      "water": 0.511,
+      "cellulose": 0.221,
+      "lignin": 0.133,
+      "hemicellulose": 0.125,
+      "mannose": 0.005,
+      "glucose": 0.002,
+      "alpha_pinene": 0.002,
+      "abietic_acid": 0.001
+    }
+  },
+  "minecraft:stripped_spruce_wood": {
+    "weight_kg": 630.0,
+    "components": {
+      "water": 0.511,
+      "cellulose": 0.221,
+      "lignin": 0.133,
+      "hemicellulose": 0.125,
+      "mannose": 0.005,
+      "glucose": 0.002,
+      "alpha_pinene": 0.002,
+      "abietic_acid": 0.001
+    }
+  },
+  "biochemical:spruce_bark": {
+    "weight_kg": 70.0,
+    "components": {
+      "water": 0.401,
+      "lignin": 0.203,
+      "cellulose": 0.111,
+      "alpha_pinene": 0.102,
+      "hemicellulose": 0.075,
+      "piceatannol": 0.05,
+      "abietic_acid": 0.041,
+      "calcium_carbonate": 0.01,
+      "mannose": 0.005,
+      "glucose": 0.002
+    }
+  },
+  "minecraft:jungle_leaves": {
+    "weight_kg": 250.0,
+    "components": {
+      "water": 0.7,
+      "cellulose": 0.1,
+      "swietenine": 0.06,
+      "hemicellulose": 0.06,
+      "lignin": 0.04,
+      "calcium_oxalate": 0.025,
+      "chlorophyll": 0.015
+    }
+  },
+  "minecraft:jungle_log": {
+    "weight_kg": 750.0,
+    "components": {
+      "water": 0.481,
+      "cellulose": 0.22,
+      "hemicellulose": 0.14,
+      "lignin": 0.12,
+      "swietenine": 0.015,
+      "catechin": 0.01,
+      "xylose": 0.007,
+      "arachidic_acid": 0.003,
+      "calcium_oxalate": 0.002,
+      "glucose": 0.002
+    }
+  },
+  "minecraft:jungle_wood": {
+    "weight_kg": 750.0,
+    "components": {
+      "water": 0.481,
+      "cellulose": 0.22,
+      "hemicellulose": 0.14,
+      "lignin": 0.12,
+      "swietenine": 0.015,
+      "catechin": 0.01,
+      "xylose": 0.007,
+      "arachidic_acid": 0.003,
+      "calcium_oxalate": 0.002,
+      "glucose": 0.002
+    }
+  },
+  "minecraft:stripped_jungle_log": {
+    "weight_kg": 675.0,
+    "components": {
+      "water": 0.494,
+      "cellulose": 0.232,
+      "hemicellulose": 0.144,
+      "lignin": 0.118,
+      "xylose": 0.007,
+      "catechin": 0.002,
+      "arachidic_acid": 0.002,
+      "glucose": 0.001
+    }
+  },
+  "minecraft:stripped_jungle_wood": {
+    "weight_kg": 675.0,
+    "components": {
+      "water": 0.494,
+      "cellulose": 0.232,
+      "hemicellulose": 0.144,
+      "lignin": 0.118,
+      "xylose": 0.007,
+      "catechin": 0.002,
+      "arachidic_acid": 0.002,
+      "glucose": 0.001
+    }
+  },
+  "biochemical:jungle_bark": {
+    "weight_kg": 75.0,
+    "components": {
+      "water": 0.364,
+      "swietenine": 0.15,
+      "lignin": 0.138,
+      "cellulose": 0.112,
+      "hemicellulose": 0.104,
+      "catechin": 0.082,
+      "calcium_oxalate": 0.02,
+      "arachidic_acid": 0.012,
+      "glucose": 0.011,
+      "xylose": 0.007
+    }
+  },
+  "minecraft:vine": {
+    "weight_kg": 100.0,
+    "components": {
+      "water": 0.75,
+      "cellulose": 0.12,
+      "hemicellulose": 0.05,
+      "polyisoprene": 0.05,
+      "lignin": 0.02,
+      "chlorophyll": 0.01
+    }
+  },
+  "minecraft:dark_oak_leaves": {
+    "weight_kg": 250.0,
+    "components": {
+      "water": 0.6,
+      "cellulose": 0.12,
+      "quercitrin": 0.1,
+      "hemicellulose": 0.08,
+      "lignin": 0.05,
+      "tannic_acid": 0.04,
+      "chlorophyll": 0.01
+    }
+  },
+  "minecraft:dark_oak_log": {
+    "weight_kg": 800.0,
+    "components": {
+      "water": 0.481,
+      "cellulose": 0.199,
+      "hemicellulose": 0.125,
+      "lignin": 0.111,
+      "quercitrin": 0.061,
+      "tannic_acid": 0.0075,
+      "xylose": 0.0054,
+      "oleic_acid": 0.005,
+      "glucose": 0.0027,
+      "calcium_carbonate": 0.0024
+    }
+  },
+  "minecraft:dark_oak_wood": {
+    "weight_kg": 800.0,
+    "components": {
+      "water": 0.481,
+      "cellulose": 0.199,
+      "hemicellulose": 0.125,
+      "lignin": 0.111,
+      "quercitrin": 0.061,
+      "tannic_acid": 0.0075,
+      "xylose": 0.0054,
+      "oleic_acid": 0.005,
+      "glucose": 0.0027,
+      "calcium_carbonate": 0.0024
+    }
+  },
+  "minecraft:stripped_dark_oak_log": {
+    "weight_kg": 720.0,
+    "components": {
+      "water": 0.49,
+      "cellulose": 0.21,
+      "hemicellulose": 0.13,
+      "lignin": 0.11,
+      "quercitrin": 0.04,
+      "xylose": 0.006,
+      "tannic_acid": 0.005,
+      "oleic_acid": 0.005,
+      "glucose": 0.003,
+      "calcium_carbonate": 0.001
+    }
+  },
+  "minecraft:stripped_dark_oak_wood": {
+    "weight_kg": 720.0,
+    "components": {
+      "water": 0.49,
+      "cellulose": 0.21,
+      "hemicellulose": 0.13,
+      "lignin": 0.11,
+      "quercitrin": 0.04,
+      "xylose": 0.006,
+      "tannic_acid": 0.005,
+      "oleic_acid": 0.005,
+      "glucose": 0.003,
+      "calcium_carbonate": 0.001
+    }
+  },
+  "biochemical:dark_oak_bark": {
+    "weight_kg": 80.0,
+    "components": {
+      "water": 0.4,
+      "quercitrin": 0.25,
+      "lignin": 0.12,
+      "cellulose": 0.1,
+      "hemicellulose": 0.08,
+      "tannic_acid": 0.03,
+      "calcium_carbonate": 0.015,
+      "oleic_acid": 0.005
+    }
+  },
+  "minecraft:acacia_leaves": {
+    "weight_kg": 250.0,
+    "components": {
+      "water": 0.45,
+      "cellulose": 0.15,
+      "catechin": 0.15,
+      "hemicellulose": 0.1,
+      "lignin": 0.08,
+      "arabinose": 0.06,
+      "chlorophyll": 0.01
+    }
+  },
+  "minecraft:acacia_log": {
+    "weight_kg": 780.0,
+    "components": {
+      "water": 0.45,
+      "cellulose": 0.22,
+      "hemicellulose": 0.14,
+      "lignin": 0.13,
+      "catechin": 0.04,
+      "robinetin": 0.008,
+      "arabinose": 0.007,
+      "linoleic_acid": 0.003,
+      "calcium_carbonate": 0.002
+    }
+  },
+  "minecraft:acacia_wood": {
+    "weight_kg": 780.0,
+    "components": {
+      "water": 0.45,
+      "cellulose": 0.22,
+      "hemicellulose": 0.14,
+      "lignin": 0.13,
+      "catechin": 0.04,
+      "robinetin": 0.008,
+      "arabinose": 0.007,
+      "linoleic_acid": 0.003,
+      "calcium_carbonate": 0.002
+    }
+  },
+  "minecraft:stripped_acacia_log": {
+    "weight_kg": 702.0,
+    "components": {
+      "water": 0.46,
+      "cellulose": 0.234,
+      "hemicellulose": 0.146,
+      "lignin": 0.131,
+      "catechin": 0.013,
+      "arabinose": 0.007,
+      "robinetin": 0.006,
+      "linoleic_acid": 0.003
+    }
+  },
+  "minecraft:stripped_acacia_wood": {
+    "weight_kg": 702.0,
+    "components": {
+      "water": 0.46,
+      "cellulose": 0.234,
+      "hemicellulose": 0.146,
+      "lignin": 0.131,
+      "catechin": 0.013,
+      "arabinose": 0.007,
+      "robinetin": 0.006,
+      "linoleic_acid": 0.003
+    }
+  },
+  "biochemical:acacia_bark": {
+    "weight_kg": 78.0,
+    "components": {
+      "water": 0.36,
+      "catechin": 0.283,
+      "lignin": 0.121,
+      "cellulose": 0.094,
+      "hemicellulose": 0.086,
+      "robinetin": 0.026,
+      "calcium_carbonate": 0.02,
+      "arabinose": 0.007,
+      "linoleic_acid": 0.003
+    }
+  },
+  "minecraft:mangrove_leaves": {
+    "weight_kg": 250.0,
+    "components": {
+      "water": 0.6,
+      "cellulose": 0.12,
+      "hemicellulose": 0.08,
+      "sodium_chloride": 0.08,
+      "lignin": 0.05,
+      "taraxerol": 0.04,
+      "procyanidin": 0.02,
+      "chlorophyll": 0.01
+    }
+  },
+  "minecraft:mangrove_log": {
+    "weight_kg": 850.0,
+    "components": {
+      "water": 0.45,
+      "cellulose": 0.2,
+      "lignin": 0.15,
+      "hemicellulose": 0.1292,
+      "procyanidin": 0.04,
+      "sodium_chloride": 0.015,
+      "galactose": 0.0063,
+      "taraxerol": 0.005,
+      "glucose": 0.0045
+    }
+  },
+  "minecraft:mangrove_wood": {
+    "weight_kg": 850.0,
+    "components": {
+      "water": 0.45,
+      "cellulose": 0.2,
+      "lignin": 0.15,
+      "hemicellulose": 0.1292,
+      "procyanidin": 0.04,
+      "sodium_chloride": 0.015,
+      "galactose": 0.0063,
+      "taraxerol": 0.005,
+      "glucose": 0.0045
+    }
+  },
+  "minecraft:stripped_mangrove_log": {
+    "weight_kg": 765.0,
+    "components": {
+      "water": 0.461,
+      "cellulose": 0.217,
+      "lignin": 0.152,
+      "hemicellulose": 0.142,
+      "procyanidin": 0.011,
+      "galactose": 0.007,
+      "sodium_chloride": 0.005,
+      "glucose": 0.005
+    }
+  },
+  "minecraft:stripped_mangrove_wood": {
+    "weight_kg": 765.0,
+    "components": {
+      "water": 0.461,
+      "cellulose": 0.217,
+      "lignin": 0.152,
+      "hemicellulose": 0.142,
+      "procyanidin": 0.011,
+      "galactose": 0.007,
+      "sodium_chloride": 0.005,
+      "glucose": 0.005
+    }
+  },
+  "biochemical:mangrove_bark": {
+    "weight_kg": 85.0,
+    "components": {
+      "water": 0.351,
+      "procyanidin": 0.301,
+      "lignin": 0.132,
+      "sodium_chloride": 0.105,
+      "cellulose": 0.047,
+      "taraxerol": 0.05,
+      "hemicellulose": 0.014
+    }
+  },
+  "minecraft:mangrove_roots": {
+    "weight_kg": 150.0,
+    "components": {
+      "water": 0.4,
+      "cellulose": 0.18,
+      "lignin": 0.14,
+      "hemicellulose": 0.1,
+      "suberin": 0.08,
+      "procyanidin": 0.05,
+      "sodium_chloride": 0.04,
+      "taraxerol": 0.005,
+      "galactose": 0.005
+    }
+  },
+  "minecraft:muddy_mangrove_roots": {
+    "weight_kg": 1350.0,
+    "components": {
+      "silicon_dioxide": 0.444,
+      "water": 0.4,
+      "aluminum_oxide": 0.074,
+      "cellulose": 0.02,
+      "lignin": 0.015,
+      "humic_acid": 0.015,
+      "hemicellulose": 0.011,
+      "suberin": 0.009,
+      "procyanidin": 0.006,
+      "sodium_chloride": 0.004,
+      "taraxerol": 0.001,
+      "galactose": 0.001
+    }
+  },
+  "minecraft:mud": {
+    "weight_kg": 1200.0,
+    "components": {
+      "silicon_dioxide": 0.5,
+      "water": 0.4,
+      "aluminum_oxide": 0.083,
+      "humic_acid": 0.017
+    }
+  },
+  "minecraft:cherry_leaves": {
+    "weight_kg": 250.0,
+    "components": {
+      "water": 0.6,
+      "cellulose": 0.12,
+      "prunasin": 0.12,
+      "hemicellulose": 0.08,
+      "lignin": 0.05,
+      "arabinose": 0.02,
+      "chlorophyll": 0.01
+    }
+  },
+  "minecraft:cherry_log": {
+    "weight_kg": 720.0,
+    "components": {
+      "water": 0.4499,
+      "cellulose": 0.2199,
+      "hemicellulose": 0.1504,
+      "lignin": 0.1401,
+      "prunasin": 0.02,
+      "arabinose": 0.0102,
+      "oleic_acid": 0.0055,
+      "calcium_carbonate": 0.004
+    }
+  },
+  "minecraft:cherry_wood": {
+    "weight_kg": 720.0,
+    "components": {
+      "water": 0.4499,
+      "cellulose": 0.2199,
+      "hemicellulose": 0.1504,
+      "lignin": 0.1401,
+      "prunasin": 0.02,
+      "arabinose": 0.0102,
+      "oleic_acid": 0.0055,
+      "calcium_carbonate": 0.004
+    }
+  },
+  "minecraft:stripped_cherry_log": {
+    "weight_kg": 648.0,
+    "components": {
+      "water": 0.461,
+      "cellulose": 0.231,
+      "hemicellulose": 0.156,
+      "lignin": 0.139,
+      "arabinose": 0.008,
+      "oleic_acid": 0.005
+    }
+  },
+  "minecraft:stripped_cherry_wood": {
+    "weight_kg": 648.0,
+    "components": {
+      "water": 0.461,
+      "cellulose": 0.231,
+      "hemicellulose": 0.156,
+      "lignin": 0.139,
+      "arabinose": 0.008,
+      "oleic_acid": 0.005
+    }
+  },
+  "biochemical:cherry_bark": {
+    "weight_kg": 72.0,
+    "components": {
+      "water": 0.35,
+      "prunasin": 0.2,
+      "lignin": 0.15,
+      "cellulose": 0.12,
+      "hemicellulose": 0.1,
+      "calcium_carbonate": 0.04,
+      "arabinose": 0.03,
+      "oleic_acid": 0.01
+    }
+  },
+  "minecraft:pale_oak_leaves": {
+    "weight_kg": 250.0,
+    "components": {
+      "water": 0.5,
+      "cellulose": 0.2,
+      "hemicellulose": 0.1,
+      "oxalic_acid": 0.08,
+      "lignin": 0.05,
+      "tannic_acid": 0.05,
+      "geosmin": 0.02
+    }
+  },
+  "minecraft:pale_oak_log": {
+    "weight_kg": 800.0,
+    "components": {
+      "water": 0.4,
+      "cellulose": 0.28,
+      "hemicellulose": 0.15,
+      "lignin": 0.09,
+      "tannic_acid": 0.04,
+      "oxalic_acid": 0.025,
+      "xylose": 0.006,
+      "geosmin": 0.005,
+      "glucose": 0.004
+    }
+  },
+  "minecraft:pale_oak_wood": {
+    "weight_kg": 800.0,
+    "components": {
+      "water": 0.4,
+      "cellulose": 0.28,
+      "hemicellulose": 0.15,
+      "lignin": 0.09,
+      "tannic_acid": 0.04,
+      "oxalic_acid": 0.025,
+      "xylose": 0.006,
+      "geosmin": 0.005,
+      "glucose": 0.004
+    }
+  },
+  "minecraft:stripped_pale_oak_log": {
+    "weight_kg": 720.0,
+    "components": {
+      "water": 0.4167,
+      "cellulose": 0.3042,
+      "hemicellulose": 0.1625,
+      "lignin": 0.0889,
+      "tannic_acid": 0.0139,
+      "xylose": 0.0067,
+      "glucose": 0.0043,
+      "oxalic_acid": 0.0028
+    }
+  },
+  "minecraft:stripped_pale_oak_wood": {
+    "weight_kg": 720.0,
+    "components": {
+      "water": 0.4167,
+      "cellulose": 0.3042,
+      "hemicellulose": 0.1625,
+      "lignin": 0.0889,
+      "tannic_acid": 0.0139,
+      "xylose": 0.0067,
+      "glucose": 0.0043,
+      "oxalic_acid": 0.0028
+    }
+  },
+  "biochemical:pale_oak_bark": {
+    "weight_kg": 80.0,
+    "components": {
+      "tannic_acid": 0.275,
+      "water": 0.25,
+      "oxalic_acid": 0.225,
+      "lignin": 0.1,
+      "cellulose": 0.0625,
+      "geosmin": 0.05,
+      "hemicellulose": 0.0375
+    }
+  },
+  "minecraft:pale_moss_block": {
+    "weight_kg": 100.0,
+    "components": {
+      "water": 0.6,
+      "cellulose": 0.15,
+      "hemicellulose": 0.1,
+      "oxalic_acid": 0.1,
+      "geosmin": 0.05
+    }
+  },
+  "minecraft:pale_moss_carpet": {
+    "weight_kg": 6.25,
+    "components": {
+      "water": 0.55,
+      "cellulose": 0.18,
+      "hemicellulose": 0.12,
+      "oxalic_acid": 0.1,
+      "geosmin": 0.05
+    }
+  },
+  "minecraft:pale_hanging_moss": {
+    "weight_kg": 25.0,
+    "components": {
+      "water": 0.65,
+      "cellulose": 0.15,
+      "hemicellulose": 0.08,
+      "oxalic_acid": 0.07,
+      "geosmin": 0.04,
+      "glycoprotein": 0.01
+    }
+  },
+  "minecraft:closed_eyeblossom": {
+    "weight_kg": 0.5,
+    "components": {
+      "water": 0.8,
+      "cellulose": 0.1,
+      "hemicellulose": 0.05,
+      "oxalic_acid": 0.03,
+      "atropine": 0.02
+    }
+  },
+  "minecraft:open_eyeblossom": {
+    "weight_kg": 0.5,
+    "components": {
+      "water": 0.78,
+      "cellulose": 0.1,
+      "hemicellulose": 0.05,
+      "oxalic_acid": 0.03,
+      "atropine": 0.02,
+      "luciferin": 0.02
+    }
+  },
+  "minecraft:dandelion": {
+    "weight_kg": 0.2,
+    "components": {
+      "water": 0.8,
+      "cellulose": 0.07,
+      "hemicellulose": 0.04,
+      "polyisoprene": 0.04,
+      "fructose": 0.03,
+      "luteolin": 0.02
+    }
+  },
+  "minecraft:poppy": {
+    "weight_kg": 0.2,
+    "components": {
+      "water": 0.8,
+      "cellulose": 0.08,
+      "hemicellulose": 0.04,
+      "rhoeadine": 0.04,
+      "fructose": 0.02,
+      "cyanidin": 0.02
+    }
+  },
+  "minecraft:blue_orchid": {
+    "weight_kg": 0.2,
+    "components": {
+      "water": 0.85,
+      "cellulose": 0.05,
+      "hemicellulose": 0.04,
+      "delphinidin": 0.04,
+      "fructose": 0.02
+    }
+  },
+  "minecraft:allium": {
+    "weight_kg": 0.2,
+    "components": {
+      "water": 0.8,
+      "cellulose": 0.08,
+      "hemicellulose": 0.05,
+      "allicin": 0.05,
+      "fructose": 0.02
+    }
+  },
+  "minecraft:azure_bluet": {
+    "weight_kg": 0.2,
+    "components": {
+      "water": 0.8,
+      "cellulose": 0.08,
+      "hemicellulose": 0.05,
+      "houstonin": 0.04,
+      "fructose": 0.03
+    }
+  },
+  "minecraft:cornflower": {
+    "weight_kg": 0.2,
+    "components": {
+      "water": 0.8,
+      "cellulose": 0.08,
+      "hemicellulose": 0.05,
+      "protocyanin": 0.05,
+      "fructose": 0.02
+    }
+  },
+  "minecraft:oxeye_daisy": {
+    "weight_kg": 0.2,
+    "components": {
+      "water": 0.8,
+      "cellulose": 0.08,
+      "hemicellulose": 0.05,
+      "apigenin": 0.04,
+      "fructose": 0.03
+    }
+  },
+  "minecraft:lily_of_the_valley": {
+    "weight_kg": 0.2,
+    "components": {
+      "water": 0.78,
+      "cellulose": 0.08,
+      "hemicellulose": 0.05,
+      "convallatoxin": 0.07,
+      "fructose": 0.02
+    }
+  },
+  "minecraft:orange_tulip": {
+    "weight_kg": 0.2,
+    "components": {
+      "water": 0.8,
+      "cellulose": 0.08,
+      "hemicellulose": 0.05,
+      "tulipalin_a": 0.04,
+      "fructose": 0.02,
+      "beta_carotene": 0.01
+    }
+  },
+  "minecraft:pink_tulip": {
+    "weight_kg": 0.2,
+    "components": {
+      "water": 0.8,
+      "cellulose": 0.08,
+      "hemicellulose": 0.05,
+      "tulipalin_a": 0.04,
+      "fructose": 0.02,
+      "cyanidin": 0.01
+    }
+  },
+  "minecraft:red_tulip": {
+    "weight_kg": 0.2,
+    "components": {
+      "water": 0.8,
+      "cellulose": 0.08,
+      "hemicellulose": 0.05,
+      "tulipalin_a": 0.04,
+      "fructose": 0.02,
+      "pelargonidin": 0.01
+    }
+  },
+  "minecraft:white_tulip": {
+    "weight_kg": 0.2,
+    "components": {
+      "water": 0.8,
+      "cellulose": 0.08,
+      "hemicellulose": 0.05,
+      "tulipalin_a": 0.04,
+      "fructose": 0.02,
+      "kaempferol": 0.01
+    }
+  },
+  "minecraft:pink_petals": {
+    "weight_kg": 0.05,
+    "components": {
+      "water": 0.85,
+      "cellulose": 0.06,
+      "hemicellulose": 0.04,
+      "cyanidin": 0.03,
+      "fructose": 0.02
+    }
+  },
+  "minecraft:wildflowers": {
+    "weight_kg": 0.2,
+    "components": {
+      "water": 0.8,
+      "cellulose": 0.08,
+      "hemicellulose": 0.05,
+      "quercetin": 0.04,
+      "fructose": 0.03
+    }
+  },
+  "minecraft:cactus_flower": {
+    "weight_kg": 0.25,
+    "components": {
+      "water": 0.85,
+      "cellulose": 0.06,
+      "hemicellulose": 0.04,
+      "betanin": 0.03,
+      "fructose": 0.02
+    }
+  },
+  "minecraft:lilac": {
+    "weight_kg": 0.5,
+    "components": {
+      "water": 0.75,
+      "cellulose": 0.12,
+      "hemicellulose": 0.06,
+      "terpineol": 0.04,
+      "fructose": 0.03
+    }
+  },
+  "minecraft:peony": {
+    "weight_kg": 0.5,
+    "components": {
+      "water": 0.75,
+      "cellulose": 0.1,
+      "hemicellulose": 0.06,
+      "paeoniflorin": 0.07,
+      "fructose": 0.02
+    }
+  },
+  "minecraft:rose_bush": {
+    "weight_kg": 0.5,
+    "components": {
+      "water": 0.7,
+      "cellulose": 0.14,
+      "hemicellulose": 0.08,
+      "geraniol": 0.05,
+      "fructose": 0.02,
+      "cyanidin": 0.01
+    }
+  },
+  "minecraft:sunflower": {
+    "weight_kg": 0.5,
+    "components": {
+      "water": 0.7,
+      "cellulose": 0.15,
+      "hemicellulose": 0.08,
+      "helianthinin": 0.04,
+      "fructose": 0.02,
+      "luteolin": 0.01
+    }
+  },
+  "minecraft:pitcher_plant": {
+    "weight_kg": 0.5,
+    "components": {
+      "water": 0.8,
+      "cellulose": 0.08,
+      "hemicellulose": 0.05,
+      "nepenthesin": 0.05,
+      "fructose": 0.02
+    }
+  },
+  "minecraft:torchflower": {
+    "weight_kg": 0.2,
+    "components": {
+      "water": 0.75,
+      "cellulose": 0.1,
+      "crocin": 0.06,
+      "hemicellulose": 0.05,
+      "fructose": 0.04
+    }
+  },
+  "minecraft:wither_rose": {
+    "weight_kg": 0.2,
+    "components": {
+      "water": 0.4,
+      "cellulose": 0.25,
+      "hemicellulose": 0.15,
+      "cadaverine": 0.1,
+      "melanin": 0.1
+    }
+  },
+  "minecraft:golden_dandelion": {
+    "weight_kg": 1.0,
+    "components": {
+      "gold": 0.8,
+      "water": 0.16,
+      "cellulose": 0.014,
+      "hemicellulose": 0.008,
+      "polyisoprene": 0.008,
+      "fructose": 0.006,
+      "luteolin": 0.004
+    }
+  },
+  "minecraft:brown_mushroom": {
+    "weight_kg": 0.1,
+    "components": {
+      "water": 0.9,
+      "chitin": 0.04,
+      "beta_glucan": 0.03,
+      "trehalose": 0.02,
+      "ergosterol": 0.005,
+      "agaritine": 0.005
+    }
+  },
+  "minecraft:red_mushroom": {
+    "weight_kg": 0.1,
+    "components": {
+      "water": 0.88,
+      "chitin": 0.04,
+      "beta_glucan": 0.03,
+      "ibotenic_acid": 0.02,
+      "muscimol": 0.015,
+      "muscaflavin": 0.01,
+      "trehalose": 0.005
+    }
+  },
+  "minecraft:red_mushroom_block": {
+    "weight_kg": 300.0,
+    "components": {
+      "water": 0.75,
+      "chitin": 0.12,
+      "beta_glucan": 0.08,
+      "muscaflavin": 0.03,
+      "ibotenic_acid": 0.01,
+      "ergosterol": 0.01
+    }
+  },
+  "minecraft:brown_mushroom_block": {
+    "weight_kg": 300.0,
+    "components": {
+      "water": 0.8,
+      "chitin": 0.1,
+      "beta_glucan": 0.07,
+      "melanin": 0.02,
+      "trehalose": 0.01
+    }
+  },
+  "minecraft:mushroom_stem": {
+    "weight_kg": 400.0,
+    "components": {
+      "water": 0.65,
+      "chitin": 0.2,
+      "beta_glucan": 0.12,
+      "ergosterol": 0.02,
+      "trehalose": 0.01
+    }
+  },
+  "minecraft:azalea_leaves": {
+    "weight_kg": 250.0,
+    "components": {
+      "water": 0.6,
+      "cellulose": 0.15,
+      "hemicellulose": 0.08,
+      "lignin": 0.07,
+      "grayanotoxin": 0.08,
+      "chlorophyll": 0.02
+    }
+  },
+  "minecraft:flowering_azalea_leaves": {
+    "weight_kg": 250.0,
+    "components": {
+      "water": 0.58,
+      "cellulose": 0.14,
+      "hemicellulose": 0.07,
+      "lignin": 0.07,
+      "grayanotoxin": 0.1,
+      "fructose": 0.02,
+      "chlorophyll": 0.02
+    }
+  },
+  "minecraft:azalea": {
+    "weight_kg": 0.5,
+    "components": {
+      "water": 0.7,
+      "cellulose": 0.1,
+      "grayanotoxin": 0.1,
+      "hemicellulose": 0.05,
+      "lignin": 0.05
+    }
+  },
+  "minecraft:flowering_azalea": {
+    "weight_kg": 0.5,
+    "components": {
+      "water": 0.68,
+      "grayanotoxin": 0.12,
+      "cellulose": 0.1,
+      "hemicellulose": 0.05,
+      "lignin": 0.03,
+      "fructose": 0.02
+    }
+  },
+  "minecraft:rooted_dirt": {
+    "weight_kg": 1100.0,
+    "components": {
+      "silicon_dioxide": 0.45,
+      "water": 0.35,
+      "aluminum_oxide": 0.08,
+      "cellulose": 0.06,
+      "suberin": 0.04,
+      "humic_acid": 0.02
+    }
+  },
+  "minecraft:hanging_roots": {
+    "weight_kg": 20.0,
+    "components": {
+      "water": 0.5,
+      "cellulose": 0.25,
+      "suberin": 0.15,
+      "hemicellulose": 0.05,
+      "lignin": 0.05
+    }
+  },
+  "minecraft:moss_block": {
+    "weight_kg": 100.0,
+    "components": {
+      "water": 0.75,
+      "cellulose": 0.12,
+      "hemicellulose": 0.08,
+      "chlorophyll": 0.03,
+      "acetic_acid": 0.02
+    }
+  },
+  "minecraft:moss_carpet": {
+    "weight_kg": 6.25,
+    "components": {
+      "water": 0.7,
+      "cellulose": 0.15,
+      "hemicellulose": 0.1,
+      "chlorophyll": 0.03,
+      "acetic_acid": 0.02
+    }
+  },
+  "minecraft:short_grass": {
+    "weight_kg": 0.05,
+    "components": {
+      "water": 0.8,
+      "cellulose": 0.1,
+      "silicon_dioxide": 0.05,
+      "chlorophyll": 0.03,
+      "fructose": 0.02
+    }
+  },
+  "minecraft:tall_grass": {
+    "weight_kg": 0.15,
+    "components": {
+      "water": 0.75,
+      "cellulose": 0.12,
+      "silicon_dioxide": 0.07,
+      "chlorophyll": 0.03,
+      "fructose": 0.03
+    }
+  },
+  "minecraft:glow_berries": {
+    "weight_kg": 0.1,
+    "components": {
+      "water": 0.9,
+      "fructose": 0.05,
+      "luciferin": 0.03,
+      "cellulose": 0.02
+    }
+  },
+  "minecraft:spore_blossom": {
+    "weight_kg": 0.5,
+    "components": {
+      "water": 0.7,
+      "chitin": 0.1,
+      "beta_glucan": 0.08,
+      "terpineol": 0.07,
+      "cellulose": 0.05
+    }
+  },
+  "minecraft:small_dripleaf": {
+    "weight_kg": 0.2,
+    "components": {
+      "water": 0.85,
+      "cellulose": 0.08,
+      "hemicellulose": 0.04,
+      "lignin": 0.02,
+      "chlorophyll": 0.01
+    }
+  },
+  "minecraft:big_dripleaf": {
+    "weight_kg": 0.8,
+    "components": {
+      "water": 0.8,
+      "cellulose": 0.1,
+      "hemicellulose": 0.05,
+      "lignin": 0.04,
+      "chlorophyll": 0.01
+    }
+  },
+  "minecraft:dirt": {
+    "weight_kg": 1100.0,
+    "components": {
+      "silicon_dioxide": 0.5,
+      "water": 0.35,
+      "aluminum_oxide": 0.12,
+      "humic_acid": 0.03
+    }
+  },
+  "minecraft:grass_block": {
+    "weight_kg": 1200.0,
+    "components": {
+      "silicon_dioxide": 0.45,
+      "water": 0.38,
+      "aluminum_oxide": 0.1,
+      "cellulose": 0.04,
+      "chlorophyll": 0.01,
+      "humic_acid": 0.02
+    }
+  },
+  "minecraft:leaf_litter": {
+    "weight_kg": 150.0,
+    "components": {
+      "water": 0.4,
+      "cellulose": 0.25,
+      "humic_acid": 0.2,
+      "lignin": 0.1,
+      "calcium_carbonate": 0.05
+    }
+  },
+  "minecraft:bamboo": {
+    "weight_kg": 8.0,
+    "components": {
+      "water": 0.5,
+      "cellulose": 0.2,
+      "hemicellulose": 0.12,
+      "silicon_dioxide": 0.1,
+      "lignin": 0.08
+    }
+  },
+  "minecraft:bamboo_block": {
+    "weight_kg": 600.0,
+    "components": {
+      "cellulose": 0.4,
+      "hemicellulose": 0.25,
+      "lignin": 0.18,
+      "silicon_dioxide": 0.12,
+      "water": 0.05
+    }
+  },
+  "minecraft:stripped_bamboo_block": {
+    "weight_kg": 600.0,
+    "components": {
+      "cellulose": 0.4,
+      "hemicellulose": 0.25,
+      "lignin": 0.18,
+      "silicon_dioxide": 0.12,
+      "water": 0.05
+    }
+  },
+  "minecraft:cactus": {
+    "weight_kg": 500.0,
+    "components": {
+      "water": 0.9,
+      "cellulose": 0.04,
+      "malic_acid": 0.03,
+      "mescaline": 0.02,
+      "lignin": 0.01
+    }
+  },
+  "minecraft:firefly_bush": {
+    "weight_kg": 0.5,
+    "components": {
+      "water": 0.7,
+      "cellulose": 0.12,
+      "luciferin": 0.08,
+      "hemicellulose": 0.05,
+      "lignin": 0.05
+    }
+  },
+  "minecraft:dead_bush": {
+    "weight_kg": 0.1,
+    "components": {
+      "cellulose": 0.55,
+      "lignin": 0.3,
+      "hemicellulose": 0.1,
+      "water": 0.05
+    }
+  },
+  "minecraft:short_dry_grass": {
+    "weight_kg": 0.04,
+    "components": {
+      "cellulose": 0.6,
+      "lignin": 0.25,
+      "hemicellulose": 0.1,
+      "water": 0.05
+    }
+  },
+  "minecraft:sugar_cane": {
+    "weight_kg": 2.0,
+    "components": {
+      "water": 0.75,
+      "sucrose": 0.15,
+      "cellulose": 0.06,
+      "lignin": 0.04
+    }
+  },
+  "minecraft:lily_pad": {
+    "weight_kg": 0.3,
+    "components": {
+      "water": 0.85,
+      "cellulose": 0.06,
+      "suberin": 0.05,
+      "chlorophyll": 0.03,
+      "air": 0.01
+    }
+  },
+  "minecraft:seagrass": {
+    "weight_kg": 0.2,
+    "components": {
+      "water": 0.88,
+      "cellulose": 0.05,
+      "sodium_chloride": 0.04,
+      "chlorophyll": 0.03
+    }
+  },
+  "minecraft:apple": {
+    "weight_kg": 0.15,
+    "components": {
+      "water": 0.84,
+      "fructose": 0.1,
+      "cellulose": 0.03,
+      "malic_acid": 0.02,
+      "pectin": 0.01
+    }
+  },
+  "minecraft:potato": {
+    "weight_kg": 0.15,
+    "components": {
+      "water": 0.78,
+      "amylopectin": 0.18,
+      "amylose": 0.03,
+      "potassium_chloride": 0.01
+    }
+  },
+  "minecraft:poisonous_potato": {
+    "weight_kg": 0.15,
+    "components": {
+      "water": 0.75,
+      "amylopectin": 0.15,
+      "solanine": 0.08,
+      "amylose": 0.02
+    }
+  },
+  "minecraft:carrot": {
+    "weight_kg": 0.1,
+    "components": {
+      "water": 0.88,
+      "beta_carotene": 0.05,
+      "sucrose": 0.04,
+      "cellulose": 0.03
+    }
+  },
+  "minecraft:beetroot": {
+    "weight_kg": 0.12,
+    "components": {
+      "water": 0.87,
+      "sucrose": 0.08,
+      "betanin": 0.03,
+      "cellulose": 0.02
+    }
+  },
+  "minecraft:cocoa_beans": {
+    "weight_kg": 0.05,
+    "components": {
+      "theobromine": 0.4,
+      "oleic_acid": 0.35,
+      "cellulose": 0.15,
+      "water": 0.1
+    }
+  },
+  "minecraft:wheat_seeds": {
+    "weight_kg": 0.01,
+    "components": {
+      "amylopectin": 0.6,
+      "phytic_acid": 0.15,
+      "gluten": 0.12,
+      "water": 0.1,
+      "oleic_acid": 0.03
+    }
+  },
+  "minecraft:melon_seeds": {
+    "weight_kg": 0.01,
+    "components": {
+      "oleic_acid": 0.45,
+      "amylopectin": 0.3,
+      "water": 0.1,
+      "phytic_acid": 0.1,
+      "cellulose": 0.05
+    }
+  },
+  "minecraft:pitcher_pod": {
+    "weight_kg": 0.05,
+    "components": {
+      "nepenthesin": 0.4,
+      "cellulose": 0.3,
+      "amylopectin": 0.2,
+      "water": 0.1
+    }
+  },
+  "minecraft:oak_sapling": {
+    "weight_kg": 2.0,
+    "components": {
+      "water": 0.7,
+      "cellulose": 0.1,
+      "hemicellulose": 0.05,
+      "chlorophyll": 0.05,
+      "tannic_acid": 0.05,
+      "phytic_acid": 0.02,
+      "lignin": 0.02,
+      "indoleacetic_acid": 0.01
+    }
+  },
+  "minecraft:birch_sapling": {
+    "weight_kg": 2.0,
+    "components": {
+      "water": 0.72,
+      "cellulose": 0.1,
+      "hemicellulose": 0.05,
+      "chlorophyll": 0.05,
+      "betulin": 0.04,
+      "phytic_acid": 0.02,
+      "lignin": 0.01,
+      "indoleacetic_acid": 0.01
+    }
+  },
+  "minecraft:spruce_sapling": {
+    "weight_kg": 2.0,
+    "components": {
+      "water": 0.65,
+      "cellulose": 0.12,
+      "hemicellulose": 0.06,
+      "alpha_pinene": 0.07,
+      "chlorophyll": 0.05,
+      "phytic_acid": 0.03,
+      "lignin": 0.01,
+      "indoleacetic_acid": 0.01
+    }
+  },
+  "minecraft:dark_oak_sapling": {
+    "weight_kg": 2.0,
+    "components": {
+      "water": 0.68,
+      "cellulose": 0.1,
+      "quercitrin": 0.08,
+      "hemicellulose": 0.05,
+      "chlorophyll": 0.05,
+      "phytic_acid": 0.02,
+      "lignin": 0.01,
+      "indoleacetic_acid": 0.01
+    }
+  },
+  "minecraft:jungle_sapling": {
+    "weight_kg": 2.0,
+    "components": {
+      "water": 0.75,
+      "cellulose": 0.08,
+      "swietenine": 0.06,
+      "hemicellulose": 0.04,
+      "chlorophyll": 0.04,
+      "phytic_acid": 0.01,
+      "lignin": 0.01,
+      "indoleacetic_acid": 0.01
+    }
+  },
+  "minecraft:acacia_sapling": {
+    "weight_kg": 2.0,
+    "components": {
+      "water": 0.6,
+      "cellulose": 0.15,
+      "catechin": 0.1,
+      "hemicellulose": 0.06,
+      "arabinose": 0.05,
+      "chlorophyll": 0.02,
+      "phytic_acid": 0.01,
+      "indoleacetic_acid": 0.01
+    }
+  },
+  "minecraft:cherry_sapling": {
+    "weight_kg": 2.0,
+    "components": {
+      "water": 0.7,
+      "cellulose": 0.1,
+      "prunasin": 0.08,
+      "hemicellulose": 0.05,
+      "chlorophyll": 0.04,
+      "phytic_acid": 0.01,
+      "lignin": 0.01,
+      "indoleacetic_acid": 0.01
+    }
+  },
+  "minecraft:pale_oak_sapling": {
+    "weight_kg": 2.0,
+    "components": {
+      "water": 0.55,
+      "cellulose": 0.18,
+      "oxalic_acid": 0.12,
+      "hemicellulose": 0.08,
+      "geosmin": 0.04,
+      "phytic_acid": 0.01,
+      "lignin": 0.01,
+      "indoleacetic_acid": 0.01
+    }
+  }
+}

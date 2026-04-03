@@ -1,5 +1,13 @@
 {
   "item.biochemical.oak_bark": "Oak Bark",
+  "item.biochemical.birch_bark": "Birch Bark",
+  "item.biochemical.spruce_bark": "Spruce Bark",
+  "item.biochemical.jungle_bark": "Jungle Bark",
+  "item.biochemical.dark_oak_bark": "Dark Oak Bark",
+  "item.biochemical.acacia_bark": "Acacia Bark",
+  "item.biochemical.cherry_bark": "Cherry Bark",
+  "item.biochemical.mangrove_bark": "Mangrove Bark",
+  "item.biochemical.pale_oak_bark": "Pale Oak Bark",
   "itemGroup.biochemical": "Biochemical",
   "biochemical.config.title": "Biochemical Config",
   "biochemical.config.category.general": "General",
