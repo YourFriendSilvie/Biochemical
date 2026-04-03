@@ -2,6 +2,7 @@ package com.yourfriendsilver.biochemical;
 
 import com.yourfriendsilver.biochemical.composition.CompositionComponentTypes;
 import com.yourfriendsilver.biochemical.composition.CompositionManager;
+import com.yourfriendsilver.biochemical.item.BiochemicalItems;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.resource.ResourceManagerHelper;
 import net.minecraft.server.packs.PackType;
@@ -14,6 +15,7 @@ public class BiochemicalMod implements ModInitializer {
 
     @Override
     public void onInitialize() {
+        BiochemicalItems.initialize();
         CompositionComponentTypes.initialize();
         ResourceManagerHelper.get(PackType.SERVER_DATA).registerReloadListener(CompositionManager.INSTANCE);
         LOGGER.info("Biochemical mod initialized for Fabric 26.1.1");

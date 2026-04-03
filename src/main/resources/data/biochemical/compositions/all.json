@@ -1,10 +1,151 @@
-{
-  "minecraft:oak_log": {
-    "weight_kg": 700.0,
-    "components": {
-      "cellulose": 0.45,
-      "hemicellulose": 0.25,
-      "lignin": 0.30
-    }
-  }
-}
+{ 
+   "minecraft:oak_log": { 
+     "weight_kg": 750.0, 
+     "components": { 
+       "water": 0.50, 
+       "cellulose": 0.20, 
+       "hemicellulose": 0.12, 
+       "lignin": 0.10,
+       "tannic_acid": 0.06,
+       "glucose": 0.006,
+       "oleic_acid": 0.005,
+       "calcium_carbonate": 0.005,
+       "xylose": 0.003,
+       "quercetin": 0.001
+     } 
+   },
+   "minecraft:oak_wood": { 
+     "weight_kg": 750.0, 
+     "components": { 
+       "water": 0.50, 
+       "cellulose": 0.20, 
+       "hemicellulose": 0.12, 
+       "lignin": 0.10,
+       "tannic_acid": 0.06,
+       "glucose": 0.006,
+       "oleic_acid": 0.005,
+       "calcium_carbonate": 0.005,
+       "xylose": 0.003,
+       "quercetin": 0.001
+     } 
+   },
+   "minecraft:stripped_oak_log": { 
+     "weight_kg": 675.0, 
+     "components": { 
+       "water": 0.511, 
+       "cellulose": 0.207, 
+       "hemicellulose": 0.125, 
+       "lignin": 0.101,
+       "tannic_acid": 0.037,
+       "glucose": 0.006,
+       "oleic_acid": 0.005,
+       "calcium_carbonate": 0.004,
+       "xylose": 0.003,
+       "quercetin": 0.001
+     } 
+   },
+   "minecraft:stripped_oak_wood": { 
+     "weight_kg": 675.0, 
+     "components": { 
+       "water": 0.511, 
+       "cellulose": 0.207, 
+       "hemicellulose": 0.125, 
+       "lignin": 0.101,
+       "tannic_acid": 0.037,
+       "glucose": 0.006,
+       "oleic_acid": 0.005,
+       "calcium_carbonate": 0.004,
+       "xylose": 0.003,
+       "quercetin": 0.001
+     } 
+   },
+   "biochemical:oak_bark": { 
+     "weight_kg": 75.0, 
+     "components": { 
+       "water": 0.400, 
+       "tannic_acid": 0.268, 
+       "cellulose": 0.133, 
+       "lignin": 0.093,
+       "hemicellulose": 0.080,
+       "calcium_carbonate": 0.013,
+       "quercetin": 0.007,
+       "oleic_acid": 0.003,
+       "glucose": 0.002,
+       "xylose": 0.001
+     } 
+   },
+   "minecraft:birch_log": { 
+     "weight_kg": 650.0, 
+     "components": { 
+       "water": 0.45, 
+       "cellulose": 0.23, 
+       "hemicellulose": 0.15, 
+       "lignin": 0.11,
+       "betulin": 0.018,
+       "xylose": 0.015,
+       "catechin": 0.009,
+       "linoleic_acid": 0.008,
+       "glucose": 0.008,
+       "calcium_carbonate": 0.002
+     } 
+   },
+   "minecraft:birch_wood": { 
+     "weight_kg": 650.0, 
+     "components": { 
+       "water": 0.45, 
+       "cellulose": 0.23, 
+       "hemicellulose": 0.15, 
+       "lignin": 0.11,
+       "betulin": 0.018,
+       "xylose": 0.015,
+       "catechin": 0.009,
+       "linoleic_acid": 0.008,
+       "glucose": 0.008,
+       "calcium_carbonate": 0.002
+     } 
+   },
+   "minecraft:stripped_birch_log": { 
+     "weight_kg": 585.0, 
+     "components": { 
+       "water": 0.466, 
+       "cellulose": 0.242, 
+       "hemicellulose": 0.155, 
+       "lignin": 0.105,
+       "xylose": 0.016,
+       "glucose": 0.008,
+       "linoleic_acid": 0.005,
+       "catechin": 0.002,
+       "calcium_carbonate": 0.001
+     } 
+   },
+   "minecraft:stripped_birch_wood": { 
+     "weight_kg": 585.0, 
+     "components": { 
+       "water": 0.466, 
+       "cellulose": 0.242, 
+       "hemicellulose": 0.155, 
+       "lignin": 0.105,
+       "xylose": 0.016,
+       "glucose": 0.008,
+       "linoleic_acid": 0.005,
+       "catechin": 0.002,
+       "calcium_carbonate": 0.001
+     } 
+   },
+   "biochemical:birch_bark": { 
+     "weight_kg": 65.0, 
+     "components": { 
+       "water": 0.307, 
+       "betulin": 0.180, 
+       "lignin": 0.155, 
+       "cellulose": 0.122,
+       "hemicellulose": 0.105,
+       "catechin": 0.072,
+       "linoleic_acid": 0.035,
+       "calcium_carbonate": 0.010,
+       "glucose": 0.008,
+       "xylose": 0.006
+     } 
+   }
+ 
+ }

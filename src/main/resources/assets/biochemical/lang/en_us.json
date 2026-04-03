@@ -1,4 +1,5 @@
 {
+  "item.biochemical.oak_bark": "Oak Bark",
   "itemGroup.biochemical": "Biochemical",
   "biochemical.config.title": "Biochemical Config",
   "biochemical.config.category.general": "General",
